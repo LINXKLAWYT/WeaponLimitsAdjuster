@@ -2,7 +2,7 @@
 
 *[Español](README.es.md)*
 
-**[Download](../../releases/latest)**
+**[Download](../../releases/latest)** · [All my GTA V mods](https://linxklawyt.github.io/klaw-gta-mods/)
 
 Raises two limits of GTA V Legacy that crash the game when there are many added weapons: `weapons.meta` files (160 to 512) and weapon components (470 to 1024). Rewritten from [gtav-WeaponLimitsAdjuster](https://github.com/alexguirre/gtav-WeaponLimitsAdjuster).
 

@@ -2,7 +2,7 @@
 
 *[English](README.md)*
 
-**[Descargar](../../releases/latest)**
+**[Descargar](../../releases/latest)** · [Todos mis mods de GTA V](https://linxklawyt.github.io/klaw-gta-mods/)
 
 Sube dos límites de GTA V Legacy que cierran el juego cuando hay muchas armas añadidas: archivos `weapons.meta` (de 160 a 512) y componentes de armas (de 470 a 1024). Reescrito a partir de [gtav-WeaponLimitsAdjuster](https://github.com/alexguirre/gtav-WeaponLimitsAdjuster).
 
