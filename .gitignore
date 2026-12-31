@@ -1,0 +1,9 @@
+bin/
+obj/
+.vs/
+*.user
+*.log
+Thumbs.db
+dist/*.asi
+Old version*/
+Otro HeapAdjuster*/
